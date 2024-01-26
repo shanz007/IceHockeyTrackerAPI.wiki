@@ -160,7 +160,21 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: Client: Premier League Mobile App
+
+Functionality:
+The Premier League Mobile App allows users to access live scores, match highlights, team news, and player statistics for Premier League matches. Users can also view league standings, upcoming fixtures, and historical match data.
+
+How it Uses the Web API:
+The mobile app interacts with the Web API to fetch real-time match data, including scores, goals, assists, and other match statistics. It also retrieves player profiles, team details, and league standings from the Web API to provide users with up-to-date information about Premier League matches and teams.
+
+Service: Premier League Analytics Dashboard
+
+Functionality:
+The Premier League Analytics Dashboard provides administrators and managers with insights and analysis of Premier League tournament data. It offers visualizations, charts, and reports on team performance, player statistics, match outcomes, and user engagement metrics.
+
+How it Uses the Web API:
+The Analytics Dashboard accesses data from the Web API to retrieve match results, player performance statistics, and user engagement metrics. It utilizes this data to generate visualizations and reports, enabling administrators and managers to make data-driven decisions and optimize strategies for the Premier League tournament.
 
 
 
@@ -182,7 +196,24 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+:pencil2: ne API that resembles the functionality provided by the IceHockeyTracker Web API is the Sports Open Data API (SODA). 
+ref :https://rapidapi.com/sportsop/api/soccer-sports-open-data 
+
+The Sports Open Data API provides access to a wide range of sports-related data, including team details, player statistics, match results, and tournament information. It covers various sports, including soccer, basketball, tennis, and ice hockey, making it relevant to the context of premier league sports administration.
+
+Functionality Provided by the Sports Open Data API:
+Team Management:
+
+The API allows users to retrieve details about sports teams, including team name, logo, players, and coach information.
+Player Statistics:
+
+Users can access player statistics such as goals scored, assists, yellow/red cards, and other performance metrics.
+Match Results:
+
+Provides access to match results, including scores, match dates, venues, and detailed statistics for each match.
+Tournament Information:
+
+Users can retrieve data about tournaments, leagues, and competitions, including schedules, standings, and historical data.
 
 ---
 
