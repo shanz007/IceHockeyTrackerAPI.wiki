@@ -140,6 +140,8 @@ Provides endpoints for tracking and reporting each user's login frequency.
 Offers API methods for calculating the total time spent by users on the site.
 Includes real-time monitoring endpoints to check which users are currently logged in.
 These functionalities collectively contribute to the efficient management and analysis of premier league sports data, ensuring that users, managers, coaches, and administrators have access to relevant information for informed decision-making and efficient sports administration.
+
+
 ![image](https://github.com/shanz007/IceHockeyTrackerAPI/assets/4506554/9476ae65-5bf5-4f90-979f-7c71a45c6e73)
 
 ---
@@ -188,8 +190,8 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Meetings|All|2h| 
+|Repository and Wiki setup|Shanaka Badde Liyanage Don|0.5h| 
+|Wiki content write up & API|Shanaka Badde Liyanage Don|4h| 
+|Wiki content write up & API|Emmanuel Ikwunna	|3h| 
+|Wiki content write up & API|Md Mobusshar Islam|3h| 
