@@ -60,7 +60,37 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: The motivation behind developing the IceHockeyTracker Web API stems from the need for premier league sports administrators to monitor and  manage league statistics , improve team management, and gain valuable insights from tournament statistics from a set of benficial APIs. By offering a centralized platform for managing player and coach data, tracking team performance, and analyzing tournament outcomes with coach feedbacks, the API aims to elevate the standard of sports administration within the premier league to make informed decisons in subsequent tournments.
+
+
+The IceHockeyTracker API can be  seamlessly integrated into GUI-based Sport League Administration systems, providing each user to access with a user-friendly interface to access their own data and especially administrators to manage premier league data efficiently. By embedding the API into existing platforms, sports administrators can leverage its functionalities to enhance their workflow, optimize team strategies, and elevate the overall quality of sports administration.
+
+The main fucntionalities are provided as of 
+
+User Management:
+Endpoint for creating premier league users with specific roles (player, coach, premier league manager). and providing each user a specific access levels to view,update their details;
+All access will be based on proper authentication and authorization mechanisms for secure access to API resources.
+
+League Management:
+API endpoints for storing and retrieving recent tournament statistics.
+Includes team details and player performance details in a cohesive manner.
+
+Manager :
+API endpoints providing access to comprehensive data for managers.
+Allows listing of players, coaches, and tournament results from a super admin point of view.
+Provides insights and analytics to facilitate informed decision-making in premier league sports administration.
+
+
+Coach :
+API endpoints providing access to update feedback for players and tournament matches .
+Provides insights and analytics to facilitate informed decision-making in premier league sports administration.
+
+
+Platform Usage Statistics:
+Endpoints for tracking and reporting each user login frequency.
+API methods for calculating the total time spent by users on the site.
+Real-time monitoring endpoints to check which users are currently logged in.
+
 
 ---
 
