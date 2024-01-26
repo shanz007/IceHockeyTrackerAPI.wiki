@@ -119,7 +119,28 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+:pencil2: User Management:
+Provides API endpoints for creating premier league users with specific roles (player, coach, premier league manager).
+Allows users to view and update their details through dedicated endpoints.
+Access levels are assigned to each user based on proper authentication and authorization mechanisms.
+Ensures secure access to API resources.
+League Management:
+Provides API endpoints for storing and retrieving recent tournament statistics.
+Includes team details and player performance details in a cohesive manner.
+Enables access to comprehensive tournament data for analysis and decision-making.
+Manager:
+Offers API endpoints for managers to access comprehensive data.
+Allows listing of players, coaches, and tournament results from a super admin point of view.
+Provides insights and analytics to facilitate informed decision-making in premier league sports administration.
+Coach:
+Provides API endpoints for coaches to update feedback for players and tournament matches.
+Offers insights and analytics to facilitate informed decision-making in premier league sports administration.
+Platform Usage Statistics:
+Provides endpoints for tracking and reporting each user's login frequency.
+Offers API methods for calculating the total time spent by users on the site.
+Includes real-time monitoring endpoints to check which users are currently logged in.
+These functionalities collectively contribute to the efficient management and analysis of premier league sports data, ensuring that users, managers, coaches, and administrators have access to relevant information for informed decision-making and efficient sports administration.
+![image](https://github.com/shanz007/IceHockeyTrackerAPI/assets/4506554/9476ae65-5bf5-4f90-979f-7c71a45c6e73)
 
 ---
 
