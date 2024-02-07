@@ -66,20 +66,20 @@ The motivation behind developing the **IceHockeyTracker Web API** stems from the
 The main functionalities are provided as follows:
 
 **User Management:**
-Endpoint for creating premier league users with specific roles (player, coach, premier league manager). and providing each user a specific access levels to view,update their details.
+Endpoint for creating premier league users with specific roles (player, coach, premier league manager). and providing each user a specific access levels to view, update their details.
 
 **League Management:**
 API endpoints for storing and retrieving recent tournament statistics.
 Includes team details and player performance details in a cohesive manner.
 
 **Manager** :
-API endpoints providing access to comprehensive data for managers.
+API endpoints provide access to comprehensive data for managers.
 Allows listing of players, coaches, and tournament results from a super admin point of view.
 Provides insights and analytics to facilitate informed decision-making in premier league sports administration.
 
 
 **Coach :**
-API endpoints providing access to update feedback for players and tournament matches .
+API endpoints provide access to update feedback for players and tournament matches.
 Provides insights and analytics to facilitate informed decision-making in premier league sports administration.
 
 
@@ -166,10 +166,10 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2:**Client**: GUI-Based Sport League Administration System
+:pencil2:**Client**: API-Based Sport League Administration System
 
 Functionality:
-The API-based Sport League Administration System provides sports administrators with a user-friendly interface to manage premier league data efficiently. It allows administrators to create premier league users with specific roles (player, coach, premier league manager) and assign them specific access levels to view and update their details.
+The API-based Sport League Administration System provides sports administrators with a user-friendly interface to manage premier league data efficiently. It allows administrators to create Premier League users with specific roles (player, coach, Premier League manager) and assign them specific access levels to view and update their details.
 
 **How it Uses the Web API:**
 
