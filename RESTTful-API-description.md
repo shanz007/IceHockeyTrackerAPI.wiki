@@ -63,9 +63,6 @@ A really short version of an overview for the RESTful Web API could be:
 :pencil2: 
 The motivation behind developing the **IceHockeyTracker Web API** stems from the need for premier league sports administrators to monitor and manage league statistics, improve team management, and gain valuable insights from tournament statistics from a set of beneficial APIs. By offering a centralized platform for managing player and coach data, tracking team performance, and analyzing tournament outcomes with coach feedback, the application will aim to elevate the standard of sports administration within the premier league to make informed decisions in subsequent tournaments.
 
-<--
-The IceHockeyTrackerAPI can be  seamlessly integrated into any GUI-based Sport League Administration system, providing each user with a user-friendly interface to access their own data and, especially, allowing administrators to manage premier league data efficiently. By embedding the project into existing platforms, sports administrators can leverage its functionalities to enhance their workflow, optimize team strategies, and elevate the overall quality of sports administration. -->
-
 The main functionalities are provided as follows:
 
 **User Management:**
@@ -172,7 +169,7 @@ Describe at least one client and one service that could use your Web API. You mu
 :pencil2:**Client**: GUI-Based Sport League Administration System
 
 Functionality:
-The GUI-Based Sport League Administration System provides sports administrators with a user-friendly interface to manage premier league data efficiently. It allows administrators to create premier league users with specific roles (player, coach, premier league manager) and assign them specific access levels to view and update their details. The system also facilitates authentication and authorization mechanisms for secure access to API resources.
+The API-based Sport League Administration System provides sports administrators with a user-friendly interface to manage premier league data efficiently. It allows administrators to create premier league users with specific roles (player, coach, premier league manager) and assign them specific access levels to view and update their details.
 
 **How it Uses the Web API:**
 
