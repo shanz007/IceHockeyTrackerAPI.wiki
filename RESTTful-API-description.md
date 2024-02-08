@@ -211,7 +211,8 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 :pencil2: The API that resembles the functionality provided by the IceHockeyTracker Web API is the Sports Open Data API (SODA). 
-ref :https://rapidapi.com/sportsop/api/soccer-sports-open-data 
+ref 1: https://developer.sportradar.com/docs/read/cricket/Cricket_v2
+ref 2: https://rapidapi.com/sportsop/api/soccer-sports-open-data 
 
 The Sports Open Data API provides access to a wide range of sports-related data, including team details, player statistics, match results, and tournament information. It covers various sports, including soccer, basketball, tennis, and ice hockey, making it relevant to the context of premier league sports administration.
 
