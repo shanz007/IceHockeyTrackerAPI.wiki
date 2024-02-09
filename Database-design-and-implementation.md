@@ -136,6 +136,28 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |team_coach_user_id|int|positive|User id of the coach |not null,unique| foreign key(User)| 
 
 
+**Representation of the relationships between above models:**
+
+
+
+**User:**
+
+* One-to-Many with Team: One user can be associated with multiple teams.
+* One-to-Many with TeamUser: One user can be part of multiple teams, and one team can have multiple users.
+* One-to-Many with Match: One user can be associated with multiple matches.
+
+**Team**:
+
+* One-to-Many with TeamUser: One team can have multiple team users.
+* One-to-Many with Match: One team can participate in multiple matches.
+
+**TeamUser**:
+
+* Many-to-One with both User and Team: Many users can belong to many teams, and many teams can have many users.
+
+**Match:**
+
+* Many-to-One with both User and Team: Many matches can involve many users and many teams.
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
