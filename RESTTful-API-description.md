@@ -84,7 +84,7 @@ Allows tracking team details and their performance details.
 
 
 
-**Manage/sponsorr** :
+**Manager/sponsor** :
 Provide access to comprehensive data for managers.
 Allows listing of players, coaches, and tournament results from a super admin point of view.
 Provides insights and analytics to facilitate informed decision-making in premier league sports administration.
