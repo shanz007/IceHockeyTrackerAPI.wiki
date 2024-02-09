@@ -185,8 +185,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Meetings|All|2h| 
+|Database design,implementation,Documentation|Shanaka Badde Liyanage Don|15h| 
+|Database design,implementation,Documentation|Emmanuel Ikwunna	|8h| 
+|Database design,implementation,Documentation|Md Mobusshar Islam|10h| 
