@@ -143,7 +143,8 @@ Provides functionality for Tracking and reporting each user's login/audit activi
 These functionalities collectively contribute to the efficient management and analysis of premier league sports data, ensuring that users, managers, coaches, and administrators have access to relevant information for informed decision-making and efficient sports administration.
 
 
-![image](https://github.com/shanz007/IceHockeyTrackerAPI/assets/4506554/9476ae65-5bf5-4f90-979f-7c71a45c6e73)
+![image](https://github.com/shanz007/IceHockeyTrackerAPI/assets/4506554/a67844de-3ca2-4986-a837-28de48e1c125)
+
 
 ---
 
