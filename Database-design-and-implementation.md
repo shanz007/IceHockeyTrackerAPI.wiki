@@ -160,7 +160,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 * Many-to-One with both User and Team: Many matches can involve many users and many teams.
 
 
-<img width="941" alt="Screenshot 2024-02-10 at 3 15 12" src="https://github.com/shanz007/IceHockeyTrackerAPI/assets/41119987/99e22ecc-7b88-4846-8746-ab51bc73e572">
+<img width="941" alt="Screenshot 2024-02-10 at 3 23 45" src="https://github.com/shanz007/IceHockeyTrackerAPI/assets/41119987/2a1dfeec-98bf-4996-b60d-a5666ee6c5bf">
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
