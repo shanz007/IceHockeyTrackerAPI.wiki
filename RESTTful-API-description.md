@@ -73,16 +73,16 @@ Allows tracking user with their specific details.
 List all the teams that participated in the previous league with their respective coach
 Allows tracking team details and their performance details.
 
-**Team & their player details:**
+**Team User:**
  List all the teams played in the previous league with their player contract details
  Allows tracking teams and their player contract details.
 
-
-**Tournament Game:**
+**Game:**
  List all the games played in the previous league with their result containing team ids with coach feedback/comments
  Allows tracking games and their performance details.
 
 
+As stated above sports administrators/managers are provided functionalities to manage or make decisions on the league 
 
 **Manager/sponsor** :
 Provide access to comprehensive data for managers.
@@ -90,9 +90,8 @@ Allows listing of players, coaches, and tournament results from a super admin po
 Provides insights and analytics to facilitate informed decision-making in premier league sports administration.
 
 
-**Platform Usage Statistics:**
-Tracking and reporting each user's login/audit activities.
----
+**Platform Statistics:**
+Tracking and retrieving statistics.
 
 
 ## Main concepts and relations
@@ -205,30 +204,29 @@ The purpose of this task is to get more familiar with what an API is. This will 
 </details>
 
 ---
+:pencil2: 
+
+Following are some of the links that we have referred to in order to understand where REST-HATEOAS or hypermedia-based concepts and practical examples are being used. We also went through commercial sports-related data APIs
 
 
+REST-HATEOAS or hypermedia concepts 
 
-:pencil2: The API that resembles the functionality provided by the IceHockeyTracker Web API is the Sports Open Data API (SODA). 
-ref 1: https://developer.sportradar.com/docs/read/cricket/Cricket_v2
+   *  https://spring.io/guides/gs/rest-hateoas
 
-ref 2: https://rapidapi.com/sportsop/api/soccer-sports-open-data 
+   *  https://restfulapi.net/hateoas/
+
+Commercial sport related Data sites :
+
+  * https://developer.sportradar.com/docs/read/cricket/Cricket_v2
+
+  * https://rapidapi.com/sportsop/api/soccer-sports-open-data 
+
+ *  https://cricket-postman.sportmonks.com/#66c4d790-d821-4834-aa77-b9b1b0d90882 
+
+ *  https://github.com/pseudo-r/Public-ESPN-API
 
 The Sports Open Data API provides access to a wide range of sports-related data, including team details, player statistics, match results, and tournament information. It covers various sports, including soccer, basketball, tennis, and ice hockey, making it relevant to the context of premier league sports administration.
 
-Functionality Provided by the Sports Open Data API:
-
-**Team Management:**
-
-The API allows users to retrieve details about sports teams, including team name, logo, players, and coach information.
-**Player Statistics:**
-
-Users can access player statistics such as goals scored, assists, yellow/red cards, and other performance metrics.
-Match Results:
-
-Provides access to match results, including scores, match dates, venues, and detailed statistics for each match.
-Tournament Information:
-
-Users can retrieve data about tournaments, leagues, and competitions, including schedules, standings, and historical data.
 
 ---
 
