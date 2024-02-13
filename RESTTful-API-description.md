@@ -119,26 +119,28 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: User component:
+:pencil2:
+
+**User component:**
 
 Provides functionality for creating premier league users with specific roles (player, coach, premier league manager).
 
 
-League Management:
+**League Management:**
 
 Provides functionality for retrieving recent tournament statistics.
 Includes team details and player performance details in a cohesive manner.
 Enables access to comprehensive tournament data for analysis and decision-making.
 
-Manager:
+**Manager**:
 
 Provides functionality for managers to access comprehensive data.
 Allows listing of players, coaches, and tournament results from a super admin point of view.
 Provides insights and analytics to facilitate informed decision-making in premier league sports administration.
 
-Platform Usage Statistics:
+**Platform Statistics:**
 
-Provides functionality for Tracking and reporting each user's login/audit activities.
+Provides functionality for Tracking and retrieving system Statistics.
 
 These functionalities collectively contribute to the efficient management and analysis of premier league sports data, ensuring that users, managers, coaches, and administrators have access to relevant information for informed decision-making and efficient sports administration.
 
@@ -165,19 +167,19 @@ Describe at least one client and one service that could use your Web API. You mu
 :pencil2:**Client**: API-Based Sport League Administration System
 
 Functionality:
-The API-based Sport League Administration System provides sports administrators with a user-friendly interface to manage premier league data efficiently. It allows administrators to create Premier League users with specific roles (player, coach, Premier League manager) and assign them specific access levels to view and update their details.
+The API-based Sport League Administration System would be implemented in following such way that sports administrators with a user-friendly interface to manage premier league data efficiently. It allows administrators to create Premier League users with specific roles (player, coach, Premier League manager) and assign them specific access levels to view and update their details.
 
 **How it Uses the Web API:**
 
-User Management: The system interacts with the User Management endpoints of the IceHockeyTracker API to create and manage premier league users. It utilizes the API to assign specific access levels to users and ensures proper authentication and authorization mechanisms are in place.
+**User Management: **The system interacts with the User Management endpoints of the IceHockeyTracker API to create and manage premier league users. It utilizes the API to assign specific access levels to users and ensures proper authentication and authorization mechanisms are in place.
 
-League Management: The system utilizes the League Management endpoints of the IceHockeyTracker API to store and retrieve recent tournament statistics. It accesses team details and player performance details in a cohesive manner to provide administrators with comprehensive insights into premier league data.
+**League Management:** The system utilizes the League Management endpoints of the IceHockeyTracker API to store and retrieve recent tournament statistics. It accesses team details and player performance details in a cohesive manner to provide administrators with comprehensive insights into premier league data.
 
-Manager Access: The system leverages the Manager API endpoints to provide managers with access to comprehensive premier league data. It enables listing of players, coaches, and tournament results from a super admin point of view, offering insights and analytics to facilitate informed decision-making in sports administration.
+**Manager Access:** The system leverages the Manager API endpoints to provide managers with access to comprehensive premier league data. It enables listing of players, coaches, and tournament results from a super admin point of view, offering insights and analytics to facilitate informed decision-making in sports administration.
 
 **Service**: Premier League Analytics Dashboard
 
-Functionality:
+**Functionality**:
 The Premier League Analytics Dashboard offers administrators and managers insights and analytics into premier league tournament data. It provides visualizations, charts, and reports on team performance, player statistics, match outcomes, and user engagement metrics.
 
 **How it Uses the Web API:**
@@ -215,10 +217,10 @@ The Sports Open Data API provides access to a wide range of sports-related data,
 
 Functionality Provided by the Sports Open Data API:
 
-Team Management:
+**Team Management:**
 
 The API allows users to retrieve details about sports teams, including team name, logo, players, and coach information.
-Player Statistics:
+**Player Statistics:**
 
 Users can access player statistics such as goals scored, assists, yellow/red cards, and other performance metrics.
 Match Results:
