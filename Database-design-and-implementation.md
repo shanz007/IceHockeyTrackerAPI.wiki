@@ -90,14 +90,47 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |password|String(256)|Alphanumeric|Password in hashed format |not null||
 |date_of_birth|date type|non-past from current date |Date of birth |not null|| 
 |email|String(64)|Alphanumeric|Email|not null, unique||
-|role|String(64)| string value either one of (player, coach, manager)|role : player, coach, manager| not null & default=player ||
+|role_id|int| positive value either one of (player, coach, manager)|| foreign key(role) ||
 |ssn|String(64)|Alphanumeric|SSN in finnish-format|not null, unique||
-|rank|int|positive|Rank has to be in 0 <= rank <= 10  |not null & default=10 ||
+|rank|int|positive|Rank has to be in 0 <= rank <= 10  |not null & default=0 ||
 
 
+**Model 2: Role model represents roles for the users: player, coach, manager, and Administrator**
 
 
-**Model 2: Team model represents a list of teams details.**
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|role_id|int|positive|Role Id  |not null & auto generated| primary key| 
+|role_name|String(64)|Alphanumeric|Role Name	|not null, unique|| 
+|role_code|String(64)|Alphanumeric|Role Code    |not null, unique||
+|role_description|String(256)|Alphanumeric|Role Description    |not null||
+
+
+**Model 3: RankBase model represents rank score for the users: player, coach, manager**
+
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|rank_base_id|int|positive|Rank Base Id |not null & auto generated| primary key| 
+|rank_score|int|positive|Rank Score	|not null || 
+|role_id|int|positive|Role Id  |not null | foreign key(role)| 
+|rank_base_description|String(256)|Alphanumeric|Rank Base Description  |not null,unique||
+
+
+**Model 4: UserRank model represents a list of ranking details for the user.**
+
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|int|positive|Team Id  |not null & auto generated| primary key| 
+|user_id|int|positive|User Id  |not null, unique| primary key,foreign Key(user)| 
+|rank_base_id|int|positive|User Id  |not null, unique| primary key,foreign Key(user)| 
+|user_comment|String(512)|Alphanumeric|Ranker COmment    |not null||
+|ranker_id|int|positive|User id of the Ranker |not null| primary key, foreign key(User)| 
+|added_date|date| date type | Ranked date >= current date| not null|| 
+
+
+**Model 5: Team model represents a list of teams details.**
 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -108,7 +141,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |team_coach_user_id|int|positive|User Id of the coach  |not null,unique| foreign key(user)| 
 
 
-**Model 3: TeamUser model represents a list of teams with its player Information.**
+**Model 6: TeamUser model represents a list of teams with its player Information.**
 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -121,7 +154,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 
 
-**Model 4: Match model represents a list of matches with Information.**
+**Model 7: Match model represents a list of matches with Information.**
 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -132,8 +165,17 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |winner_team_id|int|positive|Winner Team Id  |not null| primary key,foreign key(Team)
 |match_date|date|Non future Date |not null|| 
 |match_level|String(256)|Current match level should be either ( entry, quarterfinal , semifinal, final) |not null||
-|coach_comment|String(256)|Alphanumeric|Coach comment|not null||
-|team_coach_user_id|int|positive|User id of the coach |not null,unique| foreign key(User)| 
+
+**Model 8: MatchFeedback model represents a list of Feedback details for matches.**
+
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|int|positive|Team Id  |not null & auto generated| primary key| 
+|match_id|int|positive|Match Id  |not null, unique| foreign Key(user)| 
+|user_comment|String(512)|Alphanumeric|Ranker COmment    |not null||
+|ranker_id|int|positive|User id of the Ranker |not null|  foreign key(User)| 
+|added_date|date| date type | Ranked date >= current date| not null|| 
 
 
 **Representation of the relationships between above models:**
@@ -145,7 +187,9 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 * One-to-One with Team: One user can be associated with only one team.
 * One-to-Many with TeamUser: One user can only be part of a team, and one team can have multiple users 
+* One-to-One with Role: One user can be associated with only one role.
 * One-to-Many with Match: One user can be associated with multiple matches.
+* One-to-Many with UserRank: One user can be associated with many ranking scores.
 
 **Team**:
 
@@ -161,6 +205,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 **Match:**
 
 * Many-to-One with both User and Team: Many matches can involve many users and many teams.
+* Many-to-Many with MatchFeedback and Match: Many matches can involve many feedbacks.
 
 <img width="941" alt="Screenshot 2024-02-10 at 3 23 45" src="https://github.com/shanz007/IceHockeyTrackerAPI/assets/41119987/2a1dfeec-98bf-4996-b60d-a5666ee6c5bf">
 
