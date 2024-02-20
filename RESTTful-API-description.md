@@ -61,34 +61,38 @@ A really short version of an overview for the RESTful Web API could be:
 ---
 
 :pencil2:  
-The motivation behind developing the **IceHockeyTracker Web API** stems from the need for premier league sports administrators/sponsors to track and manage league teams with better players and coaches in future tournaments by make using tournament statistics from a set of beneficial APIs. A system to manage players and coaches with feedback/ranking mechanisms by managers, the system empowers sports administration in premier leagues to make informed decisions in subsequent tournaments.
+ 
+The **IceHockeyTracker** Web API serves as a critical sub-component within the team management component of a larger sports administration system, which typically covers all the aspects of sports administration areas like user, team, event, facility, payment, etc. The main focus is to aid directly or indirectly in decision-making for management staff regarding various matters related to player, coach, and team selections, improvements, budget planning, scheduling, etc. 
 
-The main components & their functionalities are provided as follows:
+This sub-component allows sports administrators or sponsors to track and manage league teams more effectively by utilizing tournament statistics, feedback, and rankings exposed via a set of beneficial APIs.
 
-**User:**
-   A user can be either one of the roles (player, coach, manager).
-   Allows Administrator (sponsor) to track users and retrieve their feedback & ranking given by coaches & managers respectively
-
-
-**Team:**
-   List all the teams that participated in the previous league with their respective coach feedback
-   Allows to track team and their feedback details.
-
-**Team User:**
-   List all the teams played in the tournament with their player contract details
-   Allows to track teams and their player contract details.
-
-**Match:**
-   List all the matches/games played in the previous league with their result with feedback/comments by managers
-   Allows to track matches/games and their performance details.
+The API provides access to players', coaches, and managers personal data, as well as tournament-related data. This information can be consumed by other components of the administration system with appropriate security levels, ensuring that access is permitted only upon providing access tokens to maintain the criticality and security of the data.
 
 
-As stated above sports administrators/managers are provided functionalities to manage or make decisions on the league 
+The main sports administration system may include components and provide the following functionalities 
 
 
-**Platform Statistics:**
- Allows Tracking and retrieving statistics of the tournament with prospective team formations by Administrator/Manager
- player and coach
+**Sports Administration System:**
+
+**Team Management:**
+   Handles Team management functionalities like creating and managing teams with rosters, assigning players, captains, and coaches, tracking, 
+   scheduling matches, and managing team aspects with feedback, tournament leagues, etc.
+
+**User Management:**
+    Handles user registration, authentication, and authorization. It allows administrators to manage user accounts, roles, and permissions.
+				 
+**Finance and Accounting:**
+   Handles financial-related functionalities like budgeting, invoicing, reporting, etc.
+
+**Facility Management:**
+   Handles facility-related functionalities like managing sports facilities, booking courts, maintaining equipment, etc.
+
+**Event Management:**
+   Handles event related functionalities like planning, and management of sports events like scheduling, venue selection, participant registration 
+   etc.
+
+As per the requirements and scope of this project, focus is given on some aspects of team management & user management components are considered.
+
 
 
 ## Main concepts and relations
@@ -117,31 +121,17 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2:
 
-**User component:**
+The IceHockeyTracker Web API facilitates decision-making processes. The main entity, User, encompasses personal details such as full name, email, date of birth, social security number, role, and rank. Users can assume one of the following role types: player, coach, manager, or administrator.
 
-Provides functionality for creating premier league users with specific roles (player, coach, premier league manager).
+With the exception of the Administrator role, all other users receive rankings from their designated supervisors, referring to specific Ranking Rules for each user role along with corresponding scores. These scores are utilized to rank players, coaches, and managers by their supervisors. Coaches and managers, in turn, rank players and coaches. Each user has the ability to receive scores from others.
 
+Players and coaches are associated with a team, where each team can consist of multiple players and only one coach. Furthermore, each player and coach exclusively serves one team. Contract details are maintained for every user.
 
-**Team Management:**
+All teams participate in tournament matches, and match results are recorded along with match statistics. Coaches and managers are responsible for providing feedback on each match.
 
-Provides functionality for retrieving recent tournament statistics.
-Includes team details and player performance details in a cohesive manner.
-Enables access to comprehensive tournament data for analysis and decision-making.
+The relationship among entities in the Team Management component is illustrated in the following diagram. Each component is represented in microservice architecture.
 
-**Manager/Administrator**:
-
-Provides functionality for managers to access comprehensive data.
-Allows listing of players, coaches, and tournament results from a super admin point of view.
-Provides insights and analytics to facilitate informed decision-making in premier league sports administration.
-
-**Platform Statistics:**
-
-Provides functionality for Tracking and retrieving system Statistics.
-
-These functionalities collectively contribute to the efficient management and analysis of premier league sports data, ensuring that users, managers, coaches, and administrators have access to relevant information for informed decision-making and efficient sports administration.
-
-
-![image](https://github.com/shanz007/IceHockeyTrackerAPI/assets/4506554/a67844de-3ca2-4986-a837-28de48e1c125)
+![image](https://github.com/shanz007/IceHockeyTrackerAPI/assets/4506554/6d3b98e3-c639-4a52-8174-3ce8677e372b)
 
 
 ---
