@@ -216,6 +216,9 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 :pencil2: *Write your text here*
 
+In the **IceHockeyTrackerAPI **system, the following resources are cached: User, Team, Match, and RankBase based on their frequency of access. Furthermore, they have mapping relationships with each other when performing related UPDATE and POST operations for rankings and feedback.
+
+Other minimally accessed resource endpoints are not considered at the moment.
 ---
 
 ### Authentication
