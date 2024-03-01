@@ -217,8 +217,9 @@ Explain your caching decisions here. Include an explanation for every GET method
 :pencil2: *Write your text here*
 
 In the **IceHockeyTrackerAPI **system, the following resources are cached: User, Team, Match, and RankBase based on their frequency of access. Furthermore, they have mapping relationships with each other when performing related UPDATE and POST operations for rankings and feedback.
-
 Other minimally accessed resource endpoints are not considered at the moment.
+
+
 ---
 
 ### Authentication
@@ -244,9 +245,8 @@ The player user is given permission to perform GET and PUT functionalities on th
 
 Coach and Manager users are permitted to perform GET and PUT functionalities on their own information, including personal details. Additionally, they can perform GET operations on all user's contract details, team details, and tournament matches. They are also allowed to perform GET, POST, and UPDATE operations on player rankings and match feedback.
 
-Coaches can perform GET, POST, and UPDATE operations on players Rankings, regardless of whether they belong to their team or others. Similarly, Managers can perform the same set of operations on all Coaches.
+Coaches can perform GET, POST, and UPDATE operations on players Rankings, regardless of whether they belong to their team or others. Similarly, Managers can perform the same set of operations on all Coaches.Each client is assigned an API key during user onboarding. Based on the API key provided in the header and the pre-generated password for each user, respective details will be accessible.
 
-Each client is assigned an API key during user onboarding. Based on the API key provided in the header and the pre-generated password for each user, respective details will be accessible.
 ---
 
 ## Resources allocation
