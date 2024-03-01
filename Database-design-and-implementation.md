@@ -207,7 +207,9 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 * Many-to-One with both User and Team: Many matches can involve many users and many teams.
 * Many-to-Many with MatchFeedback and Match: Many matches can involve many feedbacks.
 
-<img width="941" alt="Screenshot 2024-02-10 at 3 23 45" src="https://github.com/shanz007/IceHockeyTrackerAPI/assets/41119987/2a1dfeec-98bf-4996-b60d-a5666ee6c5bf">
+
+![Blank diagram](https://github.com/shanz007/IceHockeyTrackerAPI/assets/41119987/53ef4d98-0727-4f71-b436-11ace2a8b83f)
+
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
