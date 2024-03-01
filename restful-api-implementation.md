@@ -233,6 +233,17 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 :pencil2: *Write your text here*
 
+In the **IceHockeyTrackerAPI**, there are four types of users: players, coaches, managers, and administrators.
+
+The IceHockeyTracker Web API System facilitates decision-making for management. The most privileged user is the administrator, given sole authority to perform GET, PUT, POST, and DELETE operations on behalf of management.
+
+The player user is given permission to perform GET and PUT functionalities on their own information, including personal details. They can also perform GET operations on their ranking scores, contract details, team details, tournament match results, and feedback given by coaches and managers.
+
+Coach and Manager users are permitted to perform GET and PUT functionalities on their own information, including personal details. Additionally, they can perform GET operations on all user's contract details, team details, and tournament matches. They are also allowed to perform GET, POST, and UPDATE operations on player rankings and match feedback.
+
+Coaches can perform GET, POST, and UPDATE operations on players Rankings, regardless of whether they belong to their team or others. Similarly, Managers can perform the same set of operations on all Coaches.
+
+Each client is assigned an API key during user onboarding. Based on the API key provided in the header and the pre-generated password for each user, respective details will be accessible.
 ---
 
 ## Resources allocation
