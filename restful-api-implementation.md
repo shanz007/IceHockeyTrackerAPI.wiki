@@ -198,6 +198,31 @@ Write a short description of your JSON schemas, including key decision making fo
 ---
 
 :pencil2: *Write your text here*
+Due care has been taken into consideration, as constraints and non-nullable fields are used throughout the system. As per the requirements, JSON Schemas are used to identify and retrieve entries.
+
+User JSON Schema is validated when performing POST & UPDATE operations:
+
+full_name: String
+nick_name: String
+email: String, uses regular expression and uniqueness from the database as well
+date_of_birth: Checked for ISO format datetime strings are provided
+ssn: Validates using regular expression and against date_of_birth
+
+
+Role JSON Schema is validated when performing POST & UPDATE operations:
+
+role_type: String, not null and uniqueness from the database
+role_name: String, not null and uniqueness from the database
+role_description: String, not null
+
+
+RankBase JSON Schema is validated when performing POST & UPDATE operations:
+
+role_id: Integer and foreign key relationships checked
+rank_base_description: String, not null
+rank_score: Integer value between 0 to 10
+
+similar type of validations and constraints are checked in rest of the entities as well
 
 ---
 
