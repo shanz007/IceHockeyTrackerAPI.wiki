@@ -151,7 +151,28 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2:
+
+Due care has been taken to conform with the REST principles, such that:
+
+**Addressability**:
+
+For instance, the User resource has necessary endpoints to get user details upon providing the user id, such as http://127.0.0.1:5000/api/users/1 and http://127.0.0.1:5000/api/users/2, which give different results.
+
+Similarly, users are given the ability to edit and view user details based on unique codes:
+
+Player: /api/users/PLA/
+Coach: /api/users/COA/
+Manager: /api/users/MAN/
+Administrator: /api/users/ADM/
+
+**Uniform interface** - The system uses throughout the API endpoints and their functionalities:
+
+Protocol methods: GET, POST, PUT, and DELETE.
+
+For instance, the UserItem resource /api/users/<user_id> endpoint contains all GET, PUT, POST, and DELETE operations based on the validations of authorized user access rights.
+
+**Statelessness ** - Since the system does not maintain any client session-related data at the server end, we use each request with an API-key in the API header along with other authentication checks to identify the relevant user and authorize actions accordingly.
 
 ---
 
@@ -180,7 +201,9 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
+
+URL Converters are also used when retrieving details to eliminate overheads on the system. For example, the RoleConverter is used to identify role objects, TeamConverter for team objects, and UserConverter for user objects, and so forth. Appropriately, when fetching details, appropriate primary keys and foreign keys are used throughout the system
 
 ---
 
@@ -197,10 +220,11 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
+
 Due care has been taken into consideration, as constraints and non-nullable fields are used throughout the system. As per the requirements, JSON Schemas are used to identify and retrieve entries.
 
-User JSON Schema is validated when performing POST & UPDATE operations:
+**User JSON**  Schema is validated when performing POST & UPDATE operations:
 
 full_name: String
 nick_name: String
@@ -209,14 +233,14 @@ date_of_birth: Checked for ISO format datetime strings are provided
 ssn: Validates using regular expression and against date_of_birth
 
 
-Role JSON Schema is validated when performing POST & UPDATE operations:
+**Role JSON** Schema is validated when performing POST & UPDATE operations:
 
 role_type: String, not null and uniqueness from the database
 role_name: String, not null and uniqueness from the database
 role_description: String, not null
 
 
-RankBase JSON Schema is validated when performing POST & UPDATE operations:
+**RankBase JSON** Schema is validated when performing POST & UPDATE operations:
 
 role_id: Integer and foreign key relationships checked
 rank_base_description: String, not null
@@ -239,9 +263,9 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2:
 
-In the **IceHockeyTrackerAPI **system, the following resources are cached: User, Team, Match, and RankBase based on their frequency of access. Furthermore, they have mapping relationships with each other when performing related UPDATE and POST operations for rankings and feedback.
+In the **IceHockeyTrackerAPI** system, the following resources are cached: User, Team, Match, and RankBase based on their frequency of access. Furthermore, they have mapping relationships with each other when performing related UPDATE and POST operations for rankings and feedback.
 Other minimally accessed resource endpoints are not considered at the moment.
 
 
@@ -260,9 +284,9 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
 
-In the **IceHockeyTrackerAPI**, there are four types of users: players, coaches, managers, and administrators.
+In the  **IceHockeyTrackerAPI**,  there are four types of users: players, coaches, managers, and administrators.
 
 The IceHockeyTracker Web API System facilitates decision-making for management. The most privileged user is the administrator, given sole authority to perform GET, PUT, POST, and DELETE operations on behalf of management.
 
