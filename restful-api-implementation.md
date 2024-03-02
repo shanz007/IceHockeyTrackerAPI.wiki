@@ -56,8 +56,8 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|RoleCollection       |    /api/roles/    |          To retrieve & add role to the system            |    GET, POST                  |     Yes        |
+|RoleItem    |       /api/roles/{roleType}/       |        To access role item, update and delete upon providing roleType	              |       GET, PUT, DELETE               | Yes            |
 
 ---
 
@@ -301,9 +301,8 @@ Coaches can perform GET, POST, and UPDATE operations on players Rankings, regard
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-
+|Meetings|All|4h| 
+|Wiki content write up & API|Shanaka Badde Liyanage Don|6h| 
+|Wiki content write up & API|Emmanuel Ikwunna       	|4h| 
+|Wiki content write up & API|Md Mobusshar Islam|4h| 
 
