@@ -77,9 +77,31 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
+**Model 1: Role model represents roles for the users: player, coach, manager, and Administrator**
 
 
-**Model 1: User model represents all the users: players, coaches, and manager**
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|role_id|int|positive|Role Id  |not null & auto generated| primary key| 
+|role_name|String(64)|Alphanumeric|Role Name	|not null, unique|| 
+|role_code|String(64)|Alphanumeric|Role Code    |not null, unique||
+|role_description|String(256)|Alphanumeric|Role Description    |not null||
+
+
+**Model 2: RankBase model represents rank score for the users: player, coach, manager**
+
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|rank_base_id|int|positive|Rank Base Id |not null & auto generated| primary key| 
+|rank_score|int|positive|Rank Score	|not null || 
+|role_id|int|positive|Role Id  |not null | foreign key(role)| 
+|rank_base_description|String(256)|Alphanumeric|Rank Base Description  |not null,unique||
+
+
+
+
+**Model 3: User model represents all the users: players, coaches, and manager**
 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -93,28 +115,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |role_id|int| positive value either one of (player, coach, manager)|| foreign key(role) ||
 |ssn|String(64)|Alphanumeric|SSN in finnish-format|not null, unique||
 |rank|int|positive|Rank has to be in 0 <= rank <= 10  |not null & default=0 ||
-
-
-**Model 2: Role model represents roles for the users: player, coach, manager, and Administrator**
-
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|role_id|int|positive|Role Id  |not null & auto generated| primary key| 
-|role_name|String(64)|Alphanumeric|Role Name	|not null, unique|| 
-|role_code|String(64)|Alphanumeric|Role Code    |not null, unique||
-|role_description|String(256)|Alphanumeric|Role Description    |not null||
-
-
-**Model 3: RankBase model represents rank score for the users: player, coach, manager**
-
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|rank_base_id|int|positive|Rank Base Id |not null & auto generated| primary key| 
-|rank_score|int|positive|Rank Score	|not null || 
-|role_id|int|positive|Role Id  |not null | foreign key(role)| 
-|rank_base_description|String(256)|Alphanumeric|Rank Base Description  |not null,unique||
 
 
 **Model 4: UserRank model represents a list of ranking details for the user.**
@@ -179,8 +179,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 
 **Representation of the relationships between above models:**
-
-
 
 
 **User:**
