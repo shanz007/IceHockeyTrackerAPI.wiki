@@ -240,11 +240,10 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-## Resources allocation
+## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Meetings|All|8h| 
+|API Consumption,implementation,Documentation|Shanaka Badde Liyanage Don|22h| 
+|API Consumption,implementation,Documentation|Emmanuel Ikwunna	|14h| 
+|API Consumption,implementation,Documentation|Md Mobusshar Islam|15h| 
