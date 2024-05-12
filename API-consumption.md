@@ -61,6 +61,10 @@ You must provide a description of the application. You must clarify which are th
 ---
 :pencil2: *Write here your application description*
 
+The client application serves as a robust platform designed to streamline the management of ice hockey teams and facilitate efficient decision-making processes for sports administrators, coaches, managers, and players. With a user-friendly interface and comprehensive functionality, this application aims to optimize team strategies, enhance player performance, and improve overall sports administration efficiency. Also by leveraging the RESTful API provided by the IceHockeyTracker system, this client empowers users to effectively manage premier league data and make informed decisions to drive success on and off the ice.
+
+
+
 ---
 
 ### Functional requirements
