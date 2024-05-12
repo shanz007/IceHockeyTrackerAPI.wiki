@@ -63,7 +63,7 @@ You must provide a description of the application. You must clarify which are th
 
 The client application serves as a robust platform designed to streamline the management of ice hockey teams and facilitate efficient decision-making processes for sports administrators, coaches, managers, and players. With a user-friendly interface and comprehensive functionality, this application aims to optimize team strategies, enhance player performance, and improve overall sports administration efficiency. Also by leveraging the RESTful API provided by the IceHockeyTracker system, this client empowers users to effectively manage premier league data and make informed decisions to drive success on and off the ice.
 
-
+This application is for ice hockey teams and managers. It helps them with tasks like managing teams, scheduling matches, and tracking player performance. Users can sign up, log in, and manage their accounts with different roles like player, coach, manager, or admin. The application provides access to tournament stats, match results, and player rankings. It also has a dashboard with graphs and reports for analyzing data and making decisions. Also, the application implements robust authentication and authorization mechanisms to ensure secure access to sensitive data, with each user assigned a unique API key during onboarding and access to specific functionalities based on user roles and permissions.
 
 ---
 
