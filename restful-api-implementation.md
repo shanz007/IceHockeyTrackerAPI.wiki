@@ -173,26 +173,90 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 :pencil2:
 
-Due care has been taken to conform with the REST principles, such that:
+
+The IceHockeyTrackerAPI System has taken due care to conform with the REST principles, ensuring that each API endpoint is accessed in accordance with the following REST conformance principles:
 
 **Addressability**:
 
-For instance, the User resource has necessary endpoints to get user details upon providing the user id, such as http://127.0.0.1:5000/api/users/1 and http://127.0.0.1:5000/api/users/2, which give different results.
+For instance, the User resource has necessary endpoints to retrieve user details by providing the user ID, such as http://127.0.0.1:5000/api/users/1 and http://127.0.0.1:5000/api/users/2, which yield different results.
 
-Similarly, users are given the ability to edit and view user details based on unique codes:
+Similarly, users are provided the ability to edit, delete, and view user details based on unique codes:
 
-Player: /api/users/PLA/
-Coach: /api/users/COA/
-Manager: /api/users/MAN/
-Administrator: /api/users/ADM/
+Example:
 
-**Uniform interface** - The system uses throughout the API endpoints and their functionalities:
+Role API Resource is uniquely identified/addressed by Role ID, and the API provides facilities to delete, edit, and view role data with it.
+/api/roles/1/ - for Players
+/api/roles/2/ - for Coaches
+/api/roles/3/ - for Managers
+/api/roles/4/ - for Administrators
+Similarly, below are the rest of the resource APIs of the system:
 
-Protocol methods: GET, POST, PUT, and DELETE.
+Users
 
-For instance, the UserItem resource /api/users/<user_id> endpoint contains all GET, PUT, POST, and DELETE operations based on the validations of authorized user access rights.
+/api/users/1/ - for player user ID: 1
+/api/roles/1/users/1/ - for player user ID: 1
+/api/roles/2/users/10/ - for coach user ID: 10
+Teams
 
-**Statelessness ** - Since the system does not maintain any client session-related data at the server end, we use each request with an API-key in the API header along with other authentication checks to identify the relevant user and authorize actions accordingly.
+/api/teams/1/ - Team A
+/api/teams/2/ - Team B
+Matches
+
+/api/matches/1/ - Match 1
+/api/matches/2/ - Match 2
+Match Feedback
+
+/api/matchfeedback/1/ - Match Feedback 1
+/api/matchfeedback/2/ - Match Feedback 2
+Rank Bases
+
+/api/rankbases/1/ - Rank Base 1
+/api/rankbases/2/ - Rank Base 2
+User Rankings
+
+/api/userrankings/1/ - User Rankings 1
+/api/userrankings/2/ - User Rankings 2
+Addressability is also ensured by the fact that we are using URL converters for several resources such as Roles, Users, Teams, Rank Bases, Matches, Match Feedback, User Rankings, etc., which handle the conversion between URL and database object. For instance, Roles are identified by their role_id, Users by their user_id, Teams by their team_id, and Matches by match_id. Team User pairs are identified by (team_id, user_id)
+
+
+**Uniform interface** 
+
+The system consistently utilizes the HTTP methods, including GET, POST, PUT, and DELETE, across all API endpoints to execute their respective functionalities.
+
+GET is employed to retrieve the resource (or a collection of resources when applied to a collection). DELETE, as expected, removes the specified resource. PUT replaces the existing resource, while POST adds a new resource to the collection it targets. This standardized approach enables any developer to interact with the API seamlessly, without needing to learn new method semantics.
+
+For instance, the UserItem resource's /api/users/<user_id> endpoint encompasses all operations: GET, PUT, POST, and DELETE, based on the validations of authorized user access rights.
+
+The RoleItem resource's /api/roles/<role_id> endpoint features implementations for GET, PUT, and DELETE methods to retrieve, edit, and delete single role data respectively.
+
+GET is utilized to retrieve the resource representation.
+
+RoleCollection has a GET method that returns a list of roles in the database.
+RoleItem has a GET method that specifically returns the role specified in the URI.
+This functionality is similarly implemented across all resources.
+PUT is employed to modify the resource state.
+
+RoleItem resource includes a PUT method to edit the role specified in the URI parameter.
+This functionality is replicated across all other resources.
+POST is utilized for resource creation.
+
+RoleCollection resource incorporates a POST method to add a new role.
+This functionality mirrors the Role POST functionality across all other resources.
+DELETE removes a resource from the server.
+
+RoleItem resource possesses a DELETE method to delete the role specified in the URI parameter.
+This functionality is consistent with the Role DELETE functionality across all other resources.
+
+
+**Statelessness**
+
+The IceHockeyTrackerAPI system adheres to RESTful API principles, client session data is not retained on the server-side. Instead, API keys are utilized in the API headers, alongside additional authentication checks, to identify the relevant user and authorize actions accordingly.
+
+In line with RESTful API standards, client session data is not stored server-side. To manage user logins, authentication tokens in the form of API keys are generated and stored in the database. These keys enable users to access the server at any time.
+
+Authentication details are not maintained on the client side. Each request is accompanied by an authentication token provided in the headers. This approach ensures that each request remains independent and unaffected by previous interactions from the same client.
+
+For example, the IceHockeyTrackerAPI system is administered by an Administrator, who possesses all critical privileges. With the admin key, the Administrator can retrieve the entire user list, add or delete users, roles, and edit user and team data. To ensure security, the admin token is included in the header of each API call. Other users, such as players, coaches, and managers, have their own authentication tokens. These tokens allow them to access their own data. Users with player privileges, for instance, are restricted from viewing the entire user list or performing actions such as creating or deleting users.
 
 ---
 
@@ -225,6 +289,34 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 URL Converters are also used when retrieving details to eliminate overheads on the system. For example, the RoleConverter is used to identify role objects, TeamConverter for team objects, and UserConverter for user objects, and so forth. Appropriately, when fetching details, appropriate primary keys and foreign keys are used throughout the system
 
+URL converters comes very useful, particularly in the IceHockeyTracker system, serve several purposes hence they provide
+
+-  Dynamic routing of URLs based on parameters provided in the URL. hence URLs can be structured in a more flexible manner, allowing for easier management and expansion of the application.
+
+-  Can extract parameters from the URL and pass them to the corresponding view functions or controllers. This makes it easier to access and process data related to specific resources or actions.
+
+-  Helps in creating cleaner and more readable URLs by incorporating parameters directly into the URL path rather than as query parameters. This enhances the user experience and improves the SEO of the application.
+
+- Type Conversion and Validation: URL converters can perform type conversion and validation on parameters extracted from the URL, ensuring that the data passed to the application is of the correct type and format.
+
+For example, in the IceHockeyTracker system, URL converters could be used to handle routes for accessing different resources such as users, roles, teams, matches, etc. Parameters like user IDs, role IDs, team IDs, etc., could be extracted from the URL using converters and passed to the corresponding functions for processing. This would allow for a more organized and efficient handling of requests related to different resources in the system.
+
+Following table lists the usage of them in the system basically for mappings  and retrieving values
+
+   E.g
+    to_python takes a role_id and returns a Role object.
+    to_url takes a Role object and returns the corresponding role_id
+
+|  URL Converter name  | parameter    | description          | Example              |
+|:-------------------: |:------------:|:--------------------:|:--------------------:|
+| RoleConverter | {role_id} | Extracts and converts the role_id to a Role object and vice versa returns a 404 error if the Role is not found | /api/roles/{role_id} |
+| UserConverter | {user_id} | Extracts and converts the user_id to a User object and vice versa returns a 404 error if the User is not found | /api/users/{user_id} |
+| TeamConverter | {team_id} | Extracts and converts the team_id to a Team object and vice versa returns a 404 error if the Team is not found | /api/users/{team_id} |
+| MatchConverter | {match_id} | Extracts and converts the match_id to a Match object and vice versa;returns a 404 error if the Match is not found | /api/users/{match_id} |
+
+
+
+
 ---
 
 ### Schema Validation
@@ -242,7 +334,7 @@ Write a short description of your JSON schemas, including key decision making fo
 
 :pencil2: 
 
-Due care has been taken into consideration, as constraints and non-nullable fields are used throughout the system. As per the requirements, JSON Schemas are used to identify and retrieve entries.
+The IceHockeyTracker system taken into consideration, as constraints and non-nullable fields are used throughout the system. As per the requirements, JSON Schemas are used to identify and retrieve entries.
 
 **User JSON**  Schema is validated when performing POST & UPDATE operations:
 
@@ -288,6 +380,16 @@ Explain your caching decisions here. Include an explanation for every GET method
 In the **IceHockeyTrackerAPI** system, the following resources are cached: User, Team, Match, and RankBase based on their frequency of access. Furthermore, they have mapping relationships with each other when performing related UPDATE and POST operations for rankings and feedback.
 Other minimally accessed resource endpoints are not considered at the moment.
 
+Currently following API endpoints have been cached
+
+|  Cachec API Endpoints   | 
+|:-------------------: |
+|  /api/teams/{team_id}/teamusers/ |
+|  /api/userranks/|
+|  /api/users/{user_id}/userrankings/|
+|  /api/matchfeedbacks/|
+|  /api/matches/|
+
 
 ---
 
@@ -321,8 +423,8 @@ Coaches can perform GET, POST, and UPDATE operations on players Rankings, regard
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Meetings|All|4h| 
-|Wiki content write up & API|Shanaka Badde Liyanage Don|6h| 
+|Meetings|All|8h| 
+|Wiki content write up & API|Shanaka Badde Liyanage Don|12| 
 |Wiki content write up & API|Emmanuel Ikwunna       	|4h| 
 |Wiki content write up & API|Md Mobusshar Islam|4h| 
 
