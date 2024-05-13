@@ -57,7 +57,27 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |RoleCollection       |    /api/roles/    |          To retrieve & add role to the system            |    GET, POST                  |     Yes        |
-|RoleItem    |       /api/roles/{roleType}/       |        To access role item, update and delete upon providing roleType	              |       GET, PUT, DELETE               | Yes            |
+|RoleItem    |       /api/roles/{role_id}/       |        To access role item, update and delete upon providing role_id	              |       GET, PUT, DELETE               | Yes            |
+|UserCollection       |    /api/roles/{role_id}/users/    |          To retrieve & add user to the system upon  role_id	          |    GET, POST                  |     Yes        |
+|UserItem    |       /api/roles/{role_id}/users/{user_id}/       |        To access user item, update and delete upon providing role_id and user_id	              |       GET, PUT, DELETE               | Yes            |
+|TeamCollection       |    /api/teams/    |          To retrieve & add team to the system            |    GET, POST                  |     Yes        |
+|TeamItem    |       /api/teams/{team_id}/       |        To access team item, update and delete upon providing team_id	              |       GET, PUT, DELETE               | Yes            |
+|TeamUserCollection       |    /api/teams/{team_id}/users/    |          To retrieve team users in the system upon  team_id        |    GET, POST                  |     Yes        |
+|TeamUserItem    |       /api/teams/{team_id}/users/{user_id}       |        To access team user item to teams , update and delete upon providing team_id and user_id	              |       GET, PUT, DELETE               | Yes            |
+|MatchCollection       |    /api/matches/    |          To retrieve & add match to the system            |    GET, POST                  |     Yes        |
+|MatchItem    |       /api/matches/{match_id}/       |        To access match item, update and delete upon providing match_id	              |       GET, PUT, DELETE               | Yes            |
+|MatchfeedbackCollection       |    /api/matchfeedbacks/    |          To retrieve & add matchfeedback to the system            |    GET, POST                  |     Yes        |
+|MatchfeedbackItem    |       /api/matches/{match_id}/matchfeedbacks/{id}/       |        To access matchfeedback item, update and delete upon providing matchfeedback id	              |       GET, PUT, DELETE               | Yes            |
+|RankbasesCollection       |    /api/rankbases/    |          To retrieve & add rankbase to the system            |    GET, POST                  |     Yes        |
+|RankbasesItem    |       /api/rankbases/{rank_base_id}/       |        To access rankbase item, update and delete upon providing rank_base_id	              |       GET, PUT, DELETE               | Yes            |
+|UserranksCollection       |    /api/userranks/    |          To retrieve & add Userranks to the system            |    GET, POST                  |     Yes        |
+|UserranksItem    |       /api/userranks/{rank_base_id}/       |        To access userranks item, update and delete upon providing rank_base_id	              |       GET, PUT, DELETE               | Yes            |
+
+
+
+
+
+
 
 ---
 
