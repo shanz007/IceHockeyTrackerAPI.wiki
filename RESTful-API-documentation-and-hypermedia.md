@@ -145,10 +145,10 @@ In the IceHockeyTrackerAPI, we have used it in the following way. </em>
 
 ---
 
-## Resources allocation
+## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Meetings|All|6h| 
+|API Consumption,implementation,Documentation|Shanaka Badde Liyanage Don|18h| 
+|API Consumption,implementation,Documentation|Emmanuel Ikwunna	|11h| 
+|API Consumption,implementation,Documentation|Md Mobusshar Islam|13h| 
