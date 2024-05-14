@@ -142,6 +142,59 @@ Overall, Hypermedia implementation helps make APIs more user-friendly, adaptable
 
 In the IceHockeyTrackerAPI, we have used it in the following way. </em>
 
+**Mediatype**: application/vnd.icehoctrac+json
+
+Reasoning: I chose this mediatype to clearly identify the content as specific to the IceHockeyTrackerAPI namespace. By including "icehoctrac" in the mediatype, it ensures that the content is recognized as belonging to this particular API.
+
+
+
+**Custom Link Relations and Reasoning:**
+
+
+
+**users-all** 
+
+   This custom link relation provides a way to retrieve all users in the system. While there are standard link relations such as "collection" in the IANA standard, "users-all" is needed to specifically indicate a collection of users within the IceHockeyTrackerAPI namespace.
+
+** roles-all **
+    Similar to "users-all", this custom link relation allows retrieval of all roles in the system, specifying a collection of roles within the 
+    IceHockeyTrackerAPI namespace.
+
+**teams-all**
+
+   This custom link relation facilitates retrieving all teams in the system, indicating a collection of teams within the IceHockeyTrackerAPI namespace.
+
+**delete-role** 
+
+  Unlike standard link relations like "delete", "delete-role" is specific to the IceHockeyTrackerAPI namespace, 
+  indicating the action of deleting a role.
+
+**add-role**
+    Similarly, "add-role" specifies the action of adding a new role in the IceHockeyTrackerAPI namespace.
+
+**delete-team**
+    This custom link relation represents the action of deleting a team, specifically within the IceHockeyTrackerAPI namespace.
+
+**add-team**
+    Similar to "add-role", "add-team" specifies the action of adding a new team within the IceHockeyTrackerAPI namespace.
+
+**add-user**
+    This custom link relation indicates the action of adding a new user within the IceHockeyTrackerAPI namespace.
+
+**delete-user** 
+   Similar to "delete-role" and "delete-team", "delete-user" specifies the action of deleting a user within the IceHockeyTrackerAPI namespace.
+
+**match**   
+    This link relation allows accessing a specific match resource within the IceHockeyTrackerAPI namespace.
+
+**matches-all**  
+   This custom link relation facilitates retrieving all matches in the system, indicating a collection of matches within the
+   IceHockeyTrackerAPI  namespace.
+
+## ## **Connectedness in the API**
+
+Connectedness in the IceHockeyTrackerAPI is achieved through the use of hypermedia controls, such as custom link relations, which provide navigational guidance and enable clients to interact with various resources within the API. By including these custom link relations and ensuring their consistency throughout the API, clients can seamlessly navigate between different endpoints and perform actions such as retrieving, adding, or deleting resources. This ensures that the API remains well-connected and facilitates smooth interactions between clients and the server.
+
 
 ---
 
