@@ -200,8 +200,7 @@ The course offered  very good course content, exercises on Python-based RESTful 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Meetings|All|1h| 
+|Project review, discussion, documentation |Shanaka Badde Liyanage Don|2| 
+|Project review, discussion, documentation |Emmanuel Ikwunna	|1| 
+|Project review, discussion, documentation |Md Mobusshar Islam|1| 
