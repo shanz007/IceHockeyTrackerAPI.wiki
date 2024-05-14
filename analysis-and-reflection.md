@@ -153,8 +153,6 @@ Overall, by taking a more agile, customer-centric, and iterative approach to pro
 
 
 
-
-
 ## Comments about the project
 <details>
 <summary>
@@ -173,8 +171,8 @@ Comment where you encountered the main difficulties while doing your project wor
 :pencil2: *Write here your text*
 
 
-
 Our project encountered time limitations, impacting the completion of key tasks. Despite achieving a solid database design and establishing a good set of API identifications, building the API from scratch posed challenges, particularly with Flask integration and database management. Creating endpoints and implementing hypermedia functionality proved to be especially difficult due to our limited experience. Additionally, configuring routes and presenting data from the auxiliary service posed complexities. However all the efforts taken into completion of each tasks gradually.
+
 ---
 
 ## Comments about the course
@@ -187,7 +185,6 @@ Our project encountered time limitations, impacting the completion of key tasks.
 Make sincere comments about the course. How this course could be improved? What should be changed? What should not be changed?
 
 
-The course offered  very good course content, exercises on Python-based RESTful API development, aligning well with modern industry practices. However, improvements could be made by reducing verbosity in certain exercises and providing extra guidance on expected outputs.  Extending the course credit would also beneficial as per the current duration and the time and effort required to understand the content, especially with external dependencies.
 </bloquote>
 
 </details>
@@ -195,6 +192,9 @@ The course offered  very good course content, exercises on Python-based RESTful 
 ---
 
 :pencil2: *Write here your text*
+
+The course offered  very good course content, exercises on Python-based RESTful API development, aligning well with modern industry practices. However, improvements could be made by reducing verbosity in certain exercises and providing extra guidance on expected outputs.  Extending the course credit would also beneficial as per the current duration and the time and effort required to understand the content, especially with external dependencies.
+
 ---
 
 ## Resources allocation
