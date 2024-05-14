@@ -100,7 +100,8 @@ For all resources you must cover:
 
 :pencil2: <em>Put the link to your API documentation here</em>
 
-[Swagger API Documentation](http://127.0.0.1:5000/apidocs/) : http://127.0.0.1:5000/apidocs/
+All the relevant API documentation files for different resources/methods can be found inside the "docs" and "resources" folders. Additionally, the documentation can be accessed through the following link when it is run locally:
+http://127.0.0.1:5000/apidocs/
 
 ---
 
@@ -118,7 +119,24 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <em>Write your text here </em>
+:pencil2: <em>
+We have utilized hypermedia as per the requirements of the course submissions, and they were referenced throughout the assignment submissions as well.
+
+Hypermedia implementation in APIs is akin to providing a set of signposts and instructions with each response. These signposts (links) inform the client where they can proceed next and what actions they can take there. It's comparable to having a map that guides you through a city, indicating where to turn and what attractions are nearby.
+
+In general, they provide distinctive benefits such as:
+
+Straightforward Navigation: Hypermedia enables the inclusion of links within API responses, allowing clients to navigate the API more easily. This simplifies the discovery of resources and actions, improving the overall user experience.
+
+Dynamic Interaction: APIs can evolve over time without breaking client implementations. By providing links to related resources and actions, clients can dynamically adapt to changes in the API structure without requiring updates to their codebase.
+
+Reduced Coupling: Hypermedia-driven APIs promote loose coupling between clients and servers. Clients interact with the API based on the links provided in responses, rather than relying on fixed endpoint URLs.
+
+Standard Compliance: Hypermedia formats such as HAL (Hypertext Application Language) and JSON-LD (JSON Linked Data) adhere to established standards, promoting interoperability and compatibility with existing web technologies. This facilitates integration with other systems and services.
+
+Overall, Hypermedia implementation helps make APIs more user-friendly, adaptable to change, and compatible with other systems. It's like giving clients a helpful guidebook to navigate through the API landscape.
+
+In the IceHockeyTrackerAPI, we have used it in the following way. </em>
 
 
 ---
