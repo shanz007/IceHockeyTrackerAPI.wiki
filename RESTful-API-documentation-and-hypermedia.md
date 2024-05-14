@@ -58,6 +58,9 @@ Include a state diagram of your application, with all the application states. Ea
 
 </bloquote>
 
+![Blank diagram](https://github.com/shanz007/IceHockeyTrackerAPI/assets/41119987/3bb3b385-1108-4dcb-9b62-30973a21c27e)
+
+
 </details>
 
 ---
