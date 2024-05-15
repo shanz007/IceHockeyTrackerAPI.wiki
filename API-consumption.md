@@ -158,13 +158,16 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Add your diagrams here*
 
+
 When logged in as an Administrator:
 
 
-When logged in as a Player:
-
-
 When logged in as a Manager:
+
+![IMG_1309](https://github.com/shanz007/IceHockeyTrackerAPI/assets/41119987/f4dac73c-90de-4ac6-bf9c-81b3b5d16618)
+
+
+When logged in as a Player:
 
 
 ## Client implementation
