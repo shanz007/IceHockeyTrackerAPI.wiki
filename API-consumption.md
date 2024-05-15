@@ -172,6 +172,10 @@ When logged in as a Manager:
 
 When logged in as a Player:
 
+![IMG_1312](https://github.com/shanz007/IceHockeyTrackerAPI/assets/41119987/53351450-a446-45cc-8d7d-0697b1fc8ea7)
+
+
+
 
 ## Client implementation
 
