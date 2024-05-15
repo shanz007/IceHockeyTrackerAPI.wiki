@@ -161,6 +161,9 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 When logged in as an Administrator:
 
+![IMG_1311](https://github.com/shanz007/IceHockeyTrackerAPI/assets/41119987/dc8812ec-b82e-4ad0-830d-0483c3bceff6)
+
+
 
 When logged in as a Manager:
 
