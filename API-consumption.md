@@ -254,6 +254,13 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 :pencil2: *Put your diagram here*
 
+
+![hPF1ReCm38RlF8NLUr-WXwcLfcWzH9fQ-W1Uy5RKaR34LDhRpuawb43HTkWX0i9dy_cFs0P6pqFtMQ5Xv-4Ko5UzRBMcxT4ohE8EQBJuGHt9nf7yjJMq0WnmqiSItXjwSUP2txL7kVZTwxueaEUoe2RibhhNq-uQsPoNQ3sb5L7p9XPB1KeAgZJT-YbEie7Tm6UXMeDCCO_sAZTfI5c94bemOoY8dhkGhHhAmAoXJBg10tqD](https://github.com/shanz007/IceHockeyTrackerAPI/assets/41119987/6de09e82-c53a-46e9-8d05-1fbd20068d2b)
+
+
+
+
+
 ---
 ## Auxiliary service implementation
 
