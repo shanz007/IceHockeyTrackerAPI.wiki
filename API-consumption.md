@@ -88,6 +88,11 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ![Use case diagram](https://github.com/shanz007/IceHockeyTrackerAPI/assets/41119987/fd0f9c22-c980-4eec-86ff-9ae141cace6c)
 
+The use case diagram depicts the interactions between actors and the system in the IceHockeyTrackerAPI environment. The primary actors identified include "Administrator," "Player," "Coach," and "Manager," each representing distinct user roles within the system.
+
+The diagram illustrates various use cases that these actors can perform. For instance, the "Administrator" can manage roles, users. 
+Players, on the other hand, have limited functionalities such as registering, authenticating, and viewing tournament statistics. 
+Coaches and Managers share similar capabilities with the Administrator extending to managing teams, match schedules, match feedback, tournament statistics, rank bases, and user ranks but with restricted access to certain functionalities like managing roles.
 
 ---
 
