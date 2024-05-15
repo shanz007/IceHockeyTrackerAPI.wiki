@@ -118,6 +118,16 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 :pencil2: *Add your diagrams here*
 
+As an Administrator:
+
+![IMG_1306](https://github.com/shanz007/IceHockeyTrackerAPI/assets/41119987/7aab7362-6597-41bb-8764-c6ba9cb92c89)
+
+As a Player:
+
+![IMG_1304](https://github.com/shanz007/IceHockeyTrackerAPI/assets/41119987/580f7a03-3ed5-44df-8346-969a2d8790a2)
+
+
+
 ---
 
 ### Screen workflow
