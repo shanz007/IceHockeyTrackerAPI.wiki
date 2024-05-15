@@ -118,7 +118,25 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 :pencil2: *Add your diagrams here*
 
-![IMG_1308](https://github.com/shanz007/IceHockeyTrackerAPI/assets/41119987/a2b6a369-4f40-407f-bfe1-f43039e3034c)
+Login Page:
+
+![IMG_1308 2](https://github.com/shanz007/IceHockeyTrackerAPI/assets/41119987/b7074726-3b18-48f3-adb5-d8696f717856)
+
+
+Dashboard Page:
+
+![IMG_1308 3](https://github.com/shanz007/IceHockeyTrackerAPI/assets/41119987/a9722ca9-cfc3-41ba-b4ff-07deeb96ac4a)
+
+
+List Page:
+
+![IMG_1308 5](https://github.com/shanz007/IceHockeyTrackerAPI/assets/41119987/e80f4e7f-7a40-4f12-ab17-34192efe97a3)
+
+
+Details Page:
+
+![IMG_1308 4](https://github.com/shanz007/IceHockeyTrackerAPI/assets/41119987/33fb5fd1-1ce7-4b5c-a21a-18517db2981a)
+
 
 ---
 
