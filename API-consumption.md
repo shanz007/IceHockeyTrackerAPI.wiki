@@ -86,6 +86,9 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 :pencil2: *Draw your diagram here including a discussion of use cases*
 
+![Use case diagram](https://github.com/shanz007/IceHockeyTrackerAPI/assets/41119987/fd0f9c22-c980-4eec-86ff-9ae141cace6c)
+
+
 ---
 
 
